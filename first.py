@@ -1,6 +1,8 @@
-x = float(input ("what's x : "))
-y = float(input ("what is y : "))
+print("Hello,World!")
 
-z =x/y
+def hello(to="world"):
+    print("hello,",to)
 
-print(f"{z:.4f}")
+    name = input("what's your name? ")
+    hello()
+    print(name)
