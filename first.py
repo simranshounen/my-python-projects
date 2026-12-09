@@ -1,13 +1,21 @@
-def main():
-    x = int(input("whats x? "))
-    if is_even(x):
-        print("even")
-    else:
-        print("odd")
+name = input("What's your name? ")
 
-
-def is_even(n):
-    return n % 2 == 0
-
-
-main()
+match name:
+    case "Shun"| "Nahida" | "Kaveh" | "Alhaithum":
+        print("sumeru")
+    case "Aether" | "Lumine":
+        print("Travler")
+    case "Zhongli" | "Xiao" | "Gaming":
+        print("Liyue")
+    case "Raiden Shogun" | "Kujou Sara" | "Yae Miko":
+        print("Inazuma")
+    case "Venti" | "Varka" | "Klee" | "Durin" | "Benney":
+        print("Mondstadt")
+    case "Mavuika" | "Kinich" | "Mualani" | "Xilonen" | "Citlali":
+        print("Natlan")
+    case "Furina" | "Lyney" | "Lynette" | "Neuvilette":
+        print("Fontaine")
+    case "FLins" | "Colambina" | "jahoda":
+        print("Nod Krai")
+    case "Mitya" | "Vodyanitsa":
+        print("Snezhnaya")
