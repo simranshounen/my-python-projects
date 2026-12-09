@@ -1,8 +1,10 @@
-print("Hello,World!")
+x = input("whats x? ")
+y = input("whats y? ")
 
-def hello(to="world"):
-    print("hello,",to)
-
-    name = input("what's your name? ")
-    hello()
-    print(name)
+if x < y:
+    print("x is less than y")
+if x > y:
+    print("x is greater than y")
+if x == y:
+    print("x is equal to y")
+    
